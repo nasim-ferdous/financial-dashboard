@@ -37,3 +37,22 @@ src/
 ├── App.jsx                   # Application layout and component orchestration
 └── main.jsx                  # Entry point & Context Provider initialization
 ```
+
+## ⚙️ Installation & Setup
+
+Follow these steps to get the project running locally:
+
+1. Clone the repository:
+
+git clone <https://github.com/nasim-ferdous/financial-dashboard.git>
+cd \finance-dashboard
+
+2. Install dependencies:
+
+npm install
+
+3. Run the development server:
+
+npm run dev
+
+### Developed by Nasim Ferdous
